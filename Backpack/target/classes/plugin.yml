@@ -1,0 +1,12 @@
+name: ComBackpack
+version: 1.0
+main: project.backpack.Backpack
+api-version: '1.21'
+commands:
+  backpack:
+    description: Opens your backpack with command /backpack.
+    aliases: [bp]
+permissions:
+  backpack.use:
+    description: Allows player to use the /backpack command
+    default: true  # 'true' means that everyone have this permission at start
